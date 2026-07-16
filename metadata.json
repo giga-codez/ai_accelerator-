@@ -1,0 +1,6 @@
+{
+  "name": "Symbiosis & Capital Hub",
+  "description": "An interactive workstation combining automated digital finance simulation and hands-on brain-computer interface (BCI) upskilling tutorials to achieve digital sovereignty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
